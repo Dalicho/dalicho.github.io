@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HERTZIO — Tecnología & Comercio</title>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800&family=Barlow:wght@300;400;500&family=Source+Sans+3:wght@600&display=swap" rel="stylesheet">
 
 <!-- GSAP + ScrollTrigger + Lenis -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
@@ -457,7 +457,7 @@
 
   .servicios-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 2px;
   }
 
@@ -773,20 +773,13 @@
 
 <!-- NAV -->
 <nav id="main-nav">
-  <div class="nav-logo" id="nav-logo">
-    <svg width="36" height="44" viewBox="0 0 80 96" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <ellipse cx="40" cy="36" rx="36" ry="36" stroke="white" stroke-width="3" fill="none"/>
-      <rect x="28" y="22" width="8" height="28" fill="#e07820"/>
-      <rect x="36" y="16" width="8" height="34" fill="#f08c30"/>
-      <rect x="44" y="20" width="8" height="30" fill="#e07820"/>
-      <line x1="40" y1="72" x2="40" y2="88" stroke="white" stroke-width="3"/>
-      <line x1="28" y1="88" x2="52" y2="88" stroke="white" stroke-width="3"/>
-    </svg>
+  <a href="#inicio" class="nav-logo" id="nav-logo" style="text-decoration:none;">
+    <img src="logohtz.png" alt="Hertzio logo" style="height:42px;object-fit:contain;">
     <div>
-      <div style="font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:800;color:white;letter-spacing:0.04em;line-height:1;">HERTZIO</div>
-      <div style="font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:400;color:rgba(255,255,255,0.5);letter-spacing:0.12em;text-transform:uppercase;">Tecnología & Comercio</div>
+      <div style="font-family:'Arial Black',Arial,sans-serif;font-size:22px;font-weight:900;letter-spacing:0.04em;line-height:1;"><span style="color:#072852;">HER</span><span style="color:#D04600;">TZIO</span></div>
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:10px;font-weight:600;color:#48616A;letter-spacing:0.12em;text-transform:uppercase;">Tecnología &amp; Comercio</div>
     </div>
-  </div>
+  </a>
   <ul class="nav-links">
     <li><a href="#inicio">Inicio</a></li>
     <li><a href="#servicios">Servicios</a></li>
@@ -818,7 +811,7 @@
     </div>
     <div class="hero-stats" id="hero-stats">
       <div class="stat">
-        <div class="stat-num">+14</div>
+        <div class="stat-num">+22</div>
         <div class="stat-label">Años de experiencia</div>
       </div>
       <div class="stat">
@@ -834,18 +827,7 @@
 
   <div class="hero-visual" id="hero-visual">
     <div class="hero-logo-ring">
-      <svg width="200" height="240" viewBox="0 0 80 96" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <ellipse cx="40" cy="36" rx="34" ry="34" stroke="#e07820" stroke-width="2.5" fill="none"/>
-        <ellipse cx="40" cy="36" rx="26" ry="26" stroke="rgba(224,120,32,0.2)" stroke-width="1" fill="none"/>
-        <rect x="26" y="20" width="9" height="30" rx="1" fill="#e07820"/>
-        <rect x="35.5" y="13" width="9" height="37" rx="1" fill="#f08c30"/>
-        <rect x="45" y="18" width="9" height="32" rx="1" fill="#e07820"/>
-        <line x1="40" y1="70" x2="40" y2="86" stroke="white" stroke-width="3"/>
-        <line x1="26" y1="86" x2="54" y2="86" stroke="white" stroke-width="3"/>
-        <circle cx="40" cy="86" r="3" fill="#e07820"/>
-        <text x="10" y="108" font-family="'Barlow Condensed',sans-serif" font-size="16" font-weight="800" fill="white" letter-spacing="1">HERTZIO</text>
-        <text x="5" y="118" font-family="'Barlow Condensed',sans-serif" font-size="6.5" fill="rgba(255,255,255,0.5)" letter-spacing="1.5">TECNOLOGÍA &amp; COMERCIO</text>
-      </svg>
+      <img src="logohtz.png" alt="Hertzio" style="width:180px;height:180px;object-fit:contain;filter:drop-shadow(0 0 24px rgba(224,120,32,0.35));">
     </div>
   </div>
 
@@ -858,7 +840,7 @@
 <!-- CONTADORES -->
 <div id="numeros">
   <div class="numero-item">
-    <div class="numero-val"><span class="prefix">+</span><span class="count" data-target="14">0</span></div>
+    <div class="numero-val"><span class="prefix">+</span><span class="count" data-target="22">0</span></div>
     <div class="numero-label">Años de experiencia</div>
   </div>
   <div class="numero-item">
@@ -878,9 +860,9 @@
 <!-- MARQUEE -->
 <div class="marquee-section">
   <div class="marquee-track" id="marquee">
-    <div class="marquee-item">Instalaciones Residenciales <span class="dot"></span> Instalaciones Industriales <span class="dot"></span> Mantenimiento Eléctrico <span class="dot"></span> Tableros Eléctricos <span class="dot"></span> Redes y Cableado <span class="dot"></span> Asesoría Técnica <span class="dot"></span></div>
-    <div class="marquee-item">Instalaciones Residenciales <span class="dot"></span> Instalaciones Industriales <span class="dot"></span> Mantenimiento Eléctrico <span class="dot"></span> Tableros Eléctricos <span class="dot"></span> Redes y Cableado <span class="dot"></span> Asesoría Técnica <span class="dot"></span></div>
-    <div class="marquee-item">Instalaciones Residenciales <span class="dot"></span> Instalaciones Industriales <span class="dot"></span> Mantenimiento Eléctrico <span class="dot"></span> Tableros Eléctricos <span class="dot"></span> Redes y Cableado <span class="dot"></span> Asesoría Técnica <span class="dot"></span></div>
+    <div class="marquee-item">Instalaciones Residenciales <span class="dot"></span> Instalaciones Industriales <span class="dot"></span> Mantenimiento Eléctrico <span class="dot"></span> Asesoría y Proyectos <span class="dot"></span> +22 Años de Experiencia <span class="dot"></span> Quito, Ecuador <span class="dot"></span></div>
+    <div class="marquee-item">Instalaciones Residenciales <span class="dot"></span> Instalaciones Industriales <span class="dot"></span> Mantenimiento Eléctrico <span class="dot"></span> Asesoría y Proyectos <span class="dot"></span> +22 Años de Experiencia <span class="dot"></span> Quito, Ecuador <span class="dot"></span></div>
+    <div class="marquee-item">Instalaciones Residenciales <span class="dot"></span> Instalaciones Industriales <span class="dot"></span> Mantenimiento Eléctrico <span class="dot"></span> Asesoría y Proyectos <span class="dot"></span> +22 Años de Experiencia <span class="dot"></span> Quito, Ecuador <span class="dot"></span></div>
   </div>
 </div>
 
@@ -917,18 +899,6 @@
     </div>
     <div class="servicio-card">
       <span class="servicio-num">04</span>
-      <div class="servicio-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93l-1.41 1.41M5.34 18.66l-1.41 1.41M2 12h2m16 0h2M4.93 4.93l1.41 1.41M18.66 18.66l1.41 1.41M12 2v2m0 16v2"/></svg></div>
-      <div class="servicio-title">Tableros Eléctricos</div>
-      <p class="servicio-desc">Diseño, instalación y actualización de tableros de control eléctrico para uso doméstico, comercial e industrial.</p>
-    </div>
-    <div class="servicio-card">
-      <span class="servicio-num">05</span>
-      <div class="servicio-icon"><svg viewBox="0 0 24 24"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg></div>
-      <div class="servicio-title">Redes y Cableado</div>
-      <p class="servicio-desc">Instalación de redes eléctricas, cableado estructurado y sistemas de distribución para edificios y conjuntos residenciales.</p>
-    </div>
-    <div class="servicio-card">
-      <span class="servicio-num">06</span>
       <div class="servicio-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
       <div class="servicio-title">Asesoría y Proyectos</div>
       <p class="servicio-desc">Consultoría técnica, elaboración de planos eléctricos y acompañamiento desde el diseño hasta la ejecución de tu proyecto.</p>
@@ -971,21 +941,13 @@
   </div>
   <div class="nosotros-visual">
     <div class="nosotros-card">
-      <svg width="70" height="84" viewBox="0 0 80 96" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-bottom:32px;">
-        <ellipse cx="40" cy="36" rx="34" ry="34" stroke="#e07820" stroke-width="2.5" fill="none"/>
-        <rect x="26" y="20" width="9" height="30" rx="1" fill="#e07820"/>
-        <rect x="35.5" y="13" width="9" height="37" rx="1" fill="#f08c30"/>
-        <rect x="45" y="18" width="9" height="32" rx="1" fill="#e07820"/>
-        <line x1="40" y1="70" x2="40" y2="86" stroke="white" stroke-width="3"/>
-        <line x1="26" y1="86" x2="54" y2="86" stroke="white" stroke-width="3"/>
-        <circle cx="40" cy="86" r="3" fill="#e07820"/>
-      </svg>
+      <img src="logohtz.png" alt="Hertzio" style="width:80px;height:80px;object-fit:contain;margin-bottom:32px;filter:brightness(0) invert(1);">
       <blockquote class="nosotros-quote">
         "Conectamos tu visión con la energía que necesitas para hacerla realidad."
       </blockquote>
       <div style="margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08);display:flex;gap:36px;">
         <div>
-          <div style="font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:800;color:#e07820;">+14</div>
+          <div style="font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:800;color:#e07820;">+22</div>
           <div style="font-size:12px;color:rgba(255,255,255,0.35);font-weight:300;margin-top:2px;">Años de experiencia en el mercado</div>
         </div>
       </div>
@@ -1021,8 +983,6 @@
           <option>Instalaciones Residenciales</option>
           <option>Instalaciones Industriales</option>
           <option>Mantenimiento Eléctrico</option>
-          <option>Tableros Eléctricos</option>
-          <option>Redes y Cableado</option>
           <option>Asesoría y Proyectos</option>
         </select>
       </div>
@@ -1068,14 +1028,7 @@
 <!-- FOOTER -->
 <footer>
   <div>
-    <svg width="32" height="40" viewBox="0 0 80 96" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <ellipse cx="40" cy="36" rx="34" ry="34" stroke="rgba(255,255,255,0.4)" stroke-width="2.5" fill="none"/>
-      <rect x="26" y="20" width="9" height="30" rx="1" fill="rgba(224,120,32,0.6)"/>
-      <rect x="35.5" y="13" width="9" height="37" rx="1" fill="rgba(240,140,48,0.6)"/>
-      <rect x="45" y="18" width="9" height="32" rx="1" fill="rgba(224,120,32,0.6)"/>
-      <line x1="40" y1="70" x2="40" y2="86" stroke="rgba(255,255,255,0.3)" stroke-width="3"/>
-      <line x1="26" y1="86" x2="54" y2="86" stroke="rgba(255,255,255,0.3)" stroke-width="3"/>
-    </svg>
+    <img src="logohtz.png" alt="Hertzio" style="height:40px;object-fit:contain;opacity:0.6;filter:brightness(0) invert(1);">
   </div>
   <p class="footer-copy">© 2025 HERTZIO Tecnología & Comercio. Todos los derechos reservados.</p>
   <ul class="footer-links">
